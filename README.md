@@ -137,6 +137,18 @@ Services are listed **alphabetically**. Listing does **not** imply endorsement. 
 
 ---
 
+### WorldRouter
+
+| Field | Details |
+|-------|---------|
+| **Website** | [worldrouter.ai](https://worldrouter.ai) |
+| **Models** | 60+ models across Anthropic Claude, OpenAI GPT, Google Gemini, DeepSeek, GLM, Kimi, and MiniMax |
+| **Payment** | Pay-as-you-go credits ($20–$8,000; 100 credits = $1; 0% platform fee) via card, Alipay, WeChat Pay, and USDT/USDC on BNB Smart Chain |
+| **API Compatibility** | OpenAI-compatible (`/v1/chat/completions`) and Anthropic-compatible endpoints |
+| **Notable Features** | Unified key for Western and Chinese models; credits do not expire; metadata-only gateway logging (prompts and completions not stored); setup guides for Claude Code, Codex CLI, OpenCode, and Hermes Agent |
+
+---
+
 ### YAPI
 
 | Field | Details |
@@ -337,6 +349,7 @@ AI API 中转服务作为你的应用与上游 AI 提供商（OpenAI、Anthropic
 | **Ofox.ai** | ofox.ai | 多模型 | 见官网 | OpenAI 兼容 | 新兴平台，持续扩展 |
 | **OpenRouter** | openrouter.ai | 数百款模型 | 额度（国际卡/加密货币） | OpenAI 兼容 | 国际聚合器，按模型透明计价 |
 | **SiliconFlow 硅基流动** | siliconflow.cn | 开源 / 多模态模型 | 人民币 / 额度 | OpenAI 兼容 | 专注开源模型托管，公司运营 |
+| **WorldRouter** | worldrouter.ai | 60+ 模型（Claude / GPT / Gemini / DeepSeek / GLM / Kimi） | 信用卡 / 支付宝 / 微信 / BSC 稳定币（0 平台费） | OpenAI + Anthropic 双兼容 | 欧美与国产模型单 Key 统一接入，额度不过期，不存 Prompt 正文 |
 | **YAPI** | yapi.uk | Claude + GPT + DeepSeek + GLM + Kimi | 人民币（支付宝/微信） | OpenAI + Anthropic 双兼容 | 多模型聚合，同端点支持原生 Claude 格式，账单可追溯 |
 
 ### 如何挑选中转服务（6 个硬指标）
