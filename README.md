@@ -101,6 +101,18 @@ Services are listed **alphabetically**. Listing does **not** imply endorsement. 
 
 ---
 
+### LiteHub API
+
+| Field | Details |
+|-------|---------|
+| **Website** | [litehub.cc](https://www.litehub.cc) |
+| **Models** | GPT (OpenAI-compatible) |
+| **Payment** | WeChat Pay (CNY), pay-as-you-go, top-up from CNY 10, refunds supported |
+| **API Compatibility** | OpenAI-compatible (Base URL: https://www.litehub.cc/v1) |
+| **Notable Features** | GPT-Pro value tier at 0.16x multiplier (GPT-Plus 0.22x, GPT-Pro 0.24x, GPT-Ultra 0.27x); new users get a CNY 2 trial credit automatically; works with Cherry Studio, CC Switch and Cursor. Pricing: https://www.litehub.cc/pricing |
+
+---
+
 ### Ofox.ai
 
 | Field | Details |
