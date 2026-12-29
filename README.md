@@ -334,7 +334,8 @@ AI API 中转服务作为你的应用与上游 AI 提供商（OpenAI、Anthropic
 | **API2D** | api2d.com | GPT 系列 | 人民币（支付宝/微信） | OpenAI 兼容 | 老牌中转，稳定可靠 |
 | **CloseAI** | closeai-asia.com | GPT 系列 | 人民币（支付宝/微信） | OpenAI 兼容 | 企业级，GPT 为主 |
 | **DMXAPI** | dmxapi.cn | 多模型聚合 | 人民币 / 额度 | OpenAI 兼容 | 多上游聚合，社区常见 |
-| **Ofox.ai** | ofox.ai | 多模型 | 见官网 | OpenAI 兼容 | 新兴平台，持续扩展 |
+| **魔云 MOYUN AI**|moyunai.net|多模型聚合（Claude/GPT/Gemini/DeepSeek/Qwen/GLM/Kimi，68 个）|人民币（支付宝/微信）|OpenAI 兼容|人民币 1:1 充值、按量计费；设有破甲专线（无审查模型 GLM、DeepSeek、Kimi）；官网已做整站 SEO|
+|**Ofox.ai** | ofox.ai | 多模型 | 见官网 | OpenAI 兼容 | 新兴平台，持续扩展 |
 | **OpenRouter** | openrouter.ai | 数百款模型 | 额度（国际卡/加密货币） | OpenAI 兼容 | 国际聚合器，按模型透明计价 |
 | **SiliconFlow 硅基流动** | siliconflow.cn | 开源 / 多模态模型 | 人民币 / 额度 | OpenAI 兼容 | 专注开源模型托管，公司运营 |
 | **YAPI** | yapi.uk | Claude + GPT + DeepSeek + GLM + Kimi | 人民币（支付宝/微信） | OpenAI + Anthropic 双兼容 | 多模型聚合，同端点支持原生 Claude 格式，账单可追溯 |
@@ -358,6 +359,7 @@ AI API 中转服务作为你的应用与上游 AI 提供商（OpenAI、Anthropic
 
 ## Changelog
 
+- **2026-12-29** — Added 魔云 MOYUN AI (moyunai.net) to the list.
 - **2026-09-27** — Periodic review: entry details re-checked; freshness badge updated; the **YAPI entry's model list was corrected against its live pricing endpoint** (it had listed Gemini models the service does not currently offer).
   Platform sites are re-probed on each review cycle; entries whose site could not be
   reached from our verification host this cycle are queued for re-verification.
