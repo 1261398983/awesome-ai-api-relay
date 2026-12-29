@@ -125,6 +125,16 @@ Services are listed **alphabetically**. Listing does **not** imply endorsement. 
 
 ---
 
+### PiCode AI
+
+| Field | Details |
+|-------|---------|
+| Website | [picode.ai](https://picode.ai) |
+| Models | Claude, GPT, Gemini, DeepSeek, Grok, Kimi |
+| Payment | CNY (Alipay / WeChat Pay), pay-as-you-go |
+| API Compatibility | OpenAI-compatible (`https://api.picode.ai/v1`) |
+| Notable Features | One API for Claude Code / Codex; free credit via support; docs at [news.picode.ai](https://news.picode.ai) |
+
 ### SiliconFlow
 
 | Field | Details |
