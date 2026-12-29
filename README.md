@@ -360,7 +360,7 @@ AI API 中转服务作为你的应用与上游 AI 提供商（OpenAI、Anthropic
 ## Changelog
 
 - **2026-12-29** — Added 魔云 MOYUN AI (moyunai.net) to the list.
-- - **2026-09-27** — Periodic review: entry details re-checked; freshness badge updated; the **YAPI entry's model list was corrected against its live pricing endpoint** (it had listed Gemini models the service does not currently offer).
+- **2026-09-27** — Periodic review: entry details re-checked; freshness badge updated; the **YAPI entry's model list was corrected against its live pricing endpoint** (it had listed Gemini models the service does not currently offer).
   Platform sites are re-probed on each review cycle; entries whose site could not be
   reached from our verification host this cycle are queued for re-verification.
 - **2026-07-16** — Expanded list (AiHubMix, DMXAPI, OpenRouter, SiliconFlow); added FAQ,
